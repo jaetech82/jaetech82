@@ -14,3 +14,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+[![첫선 Verified Debut](https://cheotseon.com/expo/verified/entry-my7n6j8d-5y2w0.svg)](https://cheotseon.com/expo/cert/CS-R1-E1394)
+
+[Korea Product Discovery](https://korea-sme-discovery.pages.dev/)
